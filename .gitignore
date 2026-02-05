@@ -1,0 +1,7 @@
+.DS_Store
+
+# development, if you need it
+.dev
+
+# benchmarking artifacts
+benchmarks/results/
